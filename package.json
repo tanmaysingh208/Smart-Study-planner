@@ -1,0 +1,18 @@
+{
+  "name": "smart-study-planner",
+  "version": "1.0.0",
+  "description": "Smart Study Planner with Weakness Detection and Timetable Generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "study-planner",
+    "javascript",
+    "nodejs",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC"
+}
